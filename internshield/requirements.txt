@@ -1,0 +1,50 @@
+# InternShield Backend Dependencies
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Database
+SQLAlchemy==2.0.21
+Flask-SQLAlchemy==3.0.5
+
+# NLP and Text Analysis
+nltk==3.8.1
+textblob==0.17.1
+
+# PDF Processing
+PyPDF2==3.0.1
+
+# Domain and Network Validation
+dnspython==2.4.2
+python-whois==0.8.0
+requests==2.31.0
+
+# Data Processing
+pandas==2.1.1
+numpy==1.25.2
+
+# Security and Validation
+email-validator==2.0.0
+validators==0.22.0
+
+# Environment and Configuration
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+
+# Development Tools
+black==23.7.0
+flake8==6.0.0
+
+# Optional: Machine Learning (for advanced analysis)
+scikit-learn==1.3.0
+
+# Optional: Web Scraping (for URL analysis)
+beautifulsoup4==4.12.2
+selenium==4.15.0
+
+# Optional: Async Support
+aiohttp==3.8.6
